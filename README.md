@@ -1,5 +1,10 @@
 # FMCG Price Guard Agent
 
+[![CI](https://github.com/Linzimax/fmcg-price-guard-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Linzimax/fmcg-price-guard-agent/actions/workflows/ci.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+![MCP Ready](https://img.shields.io/badge/MCP-FastMCP-7c3aed)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 **快消电商控价与渠道合规 Agent 系统（MCP 编排 + Hybrid 规则/LLM 混合裁决 + Mobile-Use 跨端取证 + HITL 熔断）**
 
 > **脱敏说明**：本仓库为开源架构与工程演示版本。所有内置示例数据（`examples/demo_data/`）均为合成脱敏数据，不包含任何真实企业底价、真实店铺名单、登录态或设备证书。
@@ -58,7 +63,14 @@ flowchart TD
   - **单瓶安全价带**：无明确件数时 `[1.00, 1.65] × unit_min` 判合规单瓶，杜绝将 1.5 倍单瓶高价误推为 2 瓶低价；
   - **临期降级保护**：仅临期商品低价的店铺按规降为二级，不冤枉正常清仓店铺。
 - **LLM Structured Output（`llm_arbiter.py`）**：仅对 `拍1发2 / 买1送1 / 非标促销` 等 ~10% 长尾模糊样本触发 Pydantic 强校验结构化输出；置信度 `< 0.80` 自动安全降级为 `pending_mobile`，彻底杜绝幻觉误罚。
-- **离线 Eval 评测（`eval_suite.py`）**：内置 20 条边界 SKU 黄金评测集，量化对比 `Rule-Only` vs `Hybrid` 的准确率、误报率（0 False Positive）与 Token 节省率。
+- **离线 Eval 评测（`eval_suite.py`）**：内置 20 条边界 SKU 黄金评测集（覆盖 `拍1发2 / 买1送1 / 组合装 / 0添加 / 薄盐串台 / 多SKU陷阱 / 临期清仓 / 单瓶1.45x安全价带`），实测对比如下（运行 `price-guard eval` 一键复现）：
+
+| 策略 | 边界集准确率 | 误报 (FP) | 漏报 (FN) | 待移动端复核 | LLM 路由数 | Token 节省率 (vs 全量 LLM) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Rule-Only（纯规则）** | 85.0% | **0** | 2 | 6 | 0 | 100.0% |
+| **Hybrid（规则 + LLM Structured Output）** | **100.0%** | **0** | **0** | **3（减半）** | 4 / 20 | **81.7%**（千店实测 ~90%） |
+
+> 注：低置信度（`< 0.80`）或触发 `< 0.72x` 多 SKU 陷阱的样本绝不自动判低价，而是安全降级至 `pending_mobile` 交由移动端 Deep Link 实锤取证。
 
 ### 2.3 跨端 Mobile-Use 执行层 & HITL 熔断
 - **放弃高延迟纯 VLM 方案**：采用 `PC 轻扫 + Android Deep Link (goods_id 唤起) + uiautomator 无障碍 UI 树动态定位`，单次取证耗时由数十秒降至秒级。
