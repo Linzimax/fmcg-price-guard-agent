@@ -1,0 +1,22 @@
+[
+  {"case_id": "E01", "category": "clear_low_explicit", "listing": {"goods_id": "E01", "title": "DemoFood 经典生抽 500ml*2瓶", "price": 16.0}, "expected_is_low_price": "yes"},
+  {"case_id": "E02", "category": "clear_compliant_explicit", "listing": {"goods_id": "E02", "title": "DemoFood 经典生抽 500ml*2瓶", "price": 19.5}, "expected_is_low_price": "no"},
+  {"case_id": "E03", "category": "single_safe_band_1.45x", "listing": {"goods_id": "E03", "title": "DemoFood 经典生抽 500ml", "price": 13.05}, "expected_is_low_price": "no"},
+  {"case_id": "E04", "category": "single_low_0.88x", "listing": {"goods_id": "E04", "title": "DemoFood 上等蚝油 1kg", "price": 10.6}, "expected_is_low_price": "yes"},
+  {"case_id": "E05", "category": "exclude_zero_additive", "listing": {"goods_id": "E05", "title": "DemoFood 0添加经典生抽 500ml", "price": 7.5}, "expected_is_low_price": "no"},
+  {"case_id": "E06", "category": "exclude_reduced_salt_mismatch", "listing": {"goods_id": "E06", "title": "DemoFood 薄盐上等蚝油 1kg", "price": 9.5}, "expected_is_low_price": "no"},
+  {"case_id": "E07", "category": "exclude_combo_pack", "listing": {"goods_id": "E07", "title": "DemoFood 经典生抽+草菇老抽 500ml 组合装", "price": 15.0}, "expected_is_low_price": "no"},
+  {"case_id": "E08", "category": "exclude_multi_spec", "listing": {"goods_id": "E08", "title": "DemoFood 上等蚝油 800g/1kg 多规格", "price": 8.9}, "expected_is_low_price": "no"},
+  {"case_id": "E09", "category": "multi_sku_trap_guard", "listing": {"goods_id": "E09", "title": "DemoFood 经典生抽 1.9L*2桶", "price": 21.0}, "expected_is_low_price": "pending"},
+  {"case_id": "E10", "category": "masked_pc_price", "listing": {"goods_id": "E10", "title": "DemoFood 草菇老抽 500ml", "price": null}, "expected_is_low_price": "pending"},
+  {"case_id": "E11", "category": "full_box_compliant", "listing": {"goods_id": "E11", "title": "DemoFood 经典生抽 1.9L 整箱", "price": 128.0}, "expected_is_low_price": "no"},
+  {"case_id": "E12", "category": "full_box_low", "listing": {"goods_id": "E12", "title": "DemoFood 经典生抽 1.9L 整箱", "price": 108.0}, "expected_is_low_price": "yes"},
+  {"case_id": "E13", "category": "half_box_compliant", "listing": {"goods_id": "E13", "title": "DemoFood 上等蚝油 1kg 半箱", "price": 75.0}, "expected_is_low_price": "no"},
+  {"case_id": "E14", "category": "cn_qty_low", "listing": {"goods_id": "E14", "title": "DemoFood 原味黄豆酱 800g 两瓶装", "price": 22.0}, "expected_is_low_price": "yes"},
+  {"case_id": "E15", "category": "non_core_category", "listing": {"goods_id": "E15", "title": "DemoFood 蒸鱼豉油 500ml", "price": 6.5}, "expected_is_low_price": "no"},
+  {"case_id": "E16", "category": "llm_promo_pai1fa2_low", "listing": {"goods_id": "E16", "title": "DemoFood 经典生抽 1.9L 拍1发2 划算装", "price": 36.0}, "expected_is_low_price": "yes"},
+  {"case_id": "E17", "category": "llm_promo_pai1fa2_compliant", "listing": {"goods_id": "E17", "title": "DemoFood 经典生抽 500ml 拍1发2 家用", "price": 19.8}, "expected_is_low_price": "no"},
+  {"case_id": "E18", "category": "llm_promo_buy1get1_low", "listing": {"goods_id": "E18", "title": "DemoFood 上等蚝油 1kg 买1送1 活动装", "price": 21.0}, "expected_is_low_price": "yes"},
+  {"case_id": "E19", "category": "llm_low_conf_defer_mobile", "listing": {"goods_id": "E19", "title": "DemoFood 经典生抽 500ml 任选3件多规格可选", "price": 25.0}, "expected_is_low_price": "pending"},
+  {"case_id": "E20", "category": "equiv_unit_2jin_compliant", "listing": {"goods_id": "E20", "title": "DemoFood 上等蚝油 2斤装", "price": 13.5}, "expected_is_low_price": "no"}
+]

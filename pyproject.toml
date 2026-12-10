@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fmcg-price-guard-agent"
+version = "0.1.0"
+description = "FMCG E-Commerce Price Compliance & Channel Governance Agent (MCP + Hybrid Rule/LLM + Mobile-Use + HITL)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "pydantic>=2.7,<3.0",
+    "openpyxl>=3.1,<4.0",
+    "mcp>=1.2,<2.0",
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.40,<3.0"]
+pc = ["playwright>=1.45,<2.0"]
+dev = ["pytest>=8.0"]
+all = ["openai>=1.40,<3.0", "playwright>=1.45,<2.0", "pytest>=8.0"]
+
+[project.scripts]
+price-guard = "price_guard.cli:main"
+price-guard-mcp = "price_guard.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/price_guard"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

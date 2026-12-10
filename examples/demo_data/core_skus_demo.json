@@ -1,0 +1,56 @@
+[
+  {
+    "sku_id": "SKU-001",
+    "base": "经典生抽",
+    "spec": "500ml",
+    "box_qty": 12,
+    "box_min": 108.0,
+    "unit_min": 9.0,
+    "exclude_keywords": ["特级", "薄盐", "老抽"]
+  },
+  {
+    "sku_id": "SKU-002",
+    "base": "经典生抽",
+    "spec": "1.9L",
+    "box_qty": 6,
+    "box_min": 120.0,
+    "unit_min": 20.0,
+    "exclude_keywords": ["特级", "薄盐", "老抽"]
+  },
+  {
+    "sku_id": "SKU-003",
+    "base": "薄盐生抽",
+    "spec": "500ml",
+    "box_qty": 12,
+    "box_min": 132.0,
+    "unit_min": 11.0,
+    "exclude_keywords": ["老抽"]
+  },
+  {
+    "sku_id": "SKU-004",
+    "base": "上等蚝油",
+    "spec": "1kg",
+    "box_qty": 12,
+    "box_min": 144.0,
+    "unit_min": 12.0,
+    "exclude_keywords": ["薄盐", "减盐"]
+  },
+  {
+    "sku_id": "SKU-005",
+    "base": "原味黄豆酱",
+    "spec": "800g",
+    "box_qty": 12,
+    "box_min": 156.0,
+    "unit_min": 13.0,
+    "exclude_keywords": ["香辣", "麻辣", "拌饭"]
+  },
+  {
+    "sku_id": "SKU-006",
+    "base": "草菇老抽",
+    "spec": "500ml",
+    "box_qty": 12,
+    "box_min": 120.0,
+    "unit_min": 10.0,
+    "exclude_keywords": ["生抽"]
+  }
+]

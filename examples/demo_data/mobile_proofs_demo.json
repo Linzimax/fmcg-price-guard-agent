@@ -1,0 +1,11 @@
+{
+  "G2001": {
+    "goods_id": "G2001",
+    "spec_text": "1.9L*2桶整箱装",
+    "price": 42.5,
+    "qty": 2,
+    "unit_price": 21.25,
+    "is_low": false,
+    "screenshot_path": "examples/demo_data/mock_proof_G2001.png"
+  }
+}

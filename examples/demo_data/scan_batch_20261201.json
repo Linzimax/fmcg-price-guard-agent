@@ -1,0 +1,56 @@
+[
+  {
+    "store_name": "优味调味品专营店",
+    "platform": "PDD",
+    "mall_id": "88001001",
+    "status": "live",
+    "is_historical_tier1": true,
+    "listings": [
+      {"goods_id": "G1001", "title": "DemoFood 经典生抽 500ml*2瓶 家用炒菜酱油", "price": 16.5},
+      {"goods_id": "G1002", "title": "DemoFood 0添加经典生抽 500ml 零添加酿造", "price": 7.9},
+      {"goods_id": "G1003", "title": "DemoFood 上等蚝油 1kg 2斤装", "price": 13.8}
+    ]
+  },
+  {
+    "store_name": "优味调味品分店(同主体)",
+    "platform": "PDD",
+    "mall_id": "88001001",
+    "status": "live",
+    "is_historical_tier1": true,
+    "listings": [
+      {"goods_id": "G1004", "title": "DemoFood 经典生抽 1.9L 拍1发2 超值装", "price": 36.0},
+      {"goods_id": "G1005", "title": "DemoFood 草菇老抽 500ml 单瓶装", "price": 11.2}
+    ]
+  },
+  {
+    "store_name": "诚信粮油批发行",
+    "platform": "PDD",
+    "mall_id": "88001002",
+    "status": "live",
+    "is_historical_tier1": true,
+    "listings": [
+      {"goods_id": "G2001", "title": "DemoFood 经典生抽 1.9L*2桶 餐饮商用", "price": 21.0},
+      {"goods_id": "G2002", "title": "DemoFood 原味黄豆酱 800g 临期清仓特价", "price": 9.9},
+      {"goods_id": "G2003", "title": "DemoFood 经典生抽 500ml", "price": 12.9}
+    ]
+  },
+  {
+    "store_name": "兴旺百货商行",
+    "platform": "PDD",
+    "mall_id": "88001003",
+    "status": "offline",
+    "is_historical_tier1": true,
+    "listings": []
+  },
+  {
+    "store_name": "顺丰厨房杂货铺",
+    "platform": "PDD",
+    "mall_id": "88001004",
+    "status": "live",
+    "is_historical_tier1": false,
+    "listings": [
+      {"goods_id": "G4001", "title": "DemoFood 凉拌酱油 500ml 凉拌菜专用", "price": 6.8},
+      {"goods_id": "G4002", "title": "DemoFood 白灼汁 500ml 海鲜蘸料", "price": 8.5}
+    ]
+  }
+]
